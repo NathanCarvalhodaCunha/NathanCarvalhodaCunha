@@ -49,6 +49,8 @@
 <img width="8" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="36" alt="css logo" title="css" />
 <img width="8" />
+<img src="assets/icons/esbuild.svg" height="36" alt="esbuild logo" title="esbuild" />
+<img width="8" />
 <img src="assets/icons/espressif.svg" height="36" alt="esp32 (espressif) logo" title="esp32 (espressif)" />
 <img width="8" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="36" alt="git logo" title="git" />
@@ -71,9 +73,19 @@
 <img width="8" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="36" alt="mysql logo" title="mysql" />
 <img width="8" />
+<img src="assets/icons/neon.svg" height="36" alt="neon logo" title="neon" />
+<img width="8" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="36" alt="node.js logo" title="node.js" />
 <img width="8" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="36" alt="npm logo" title="npm" />
+<img width="8" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="36" alt="php logo" title="php" />
+<img width="8" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="36" alt="postgresql logo" title="postgresql" />
+<img width="8" />
+<img src="assets/icons/preact.svg" height="36" alt="preact logo" title="preact" />
+<img width="8" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/pwa-dark.svg" /><img src="assets/icons/pwa.svg" height="36" alt="pwa logo" title="pwa" /></picture>
 <img width="8" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36" alt="python logo" title="python" />
 <img width="8" />
