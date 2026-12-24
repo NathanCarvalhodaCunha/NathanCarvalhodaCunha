@@ -79,6 +79,10 @@
 <img width="8" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="36" alt="npm logo" title="npm" />
 <img width="8" />
+<img src="assets/icons/openid.svg" height="36" alt="openid logo" title="openid" />
+<img width="8" />
+<img src="assets/icons/pglite.svg" height="36" alt="pglite logo" title="pglite" />
+<img width="8" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="36" alt="php logo" title="php" />
 <img width="8" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="36" alt="postgresql logo" title="postgresql" />
@@ -90,6 +94,8 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36" alt="python logo" title="python" />
 <img width="8" />
 <img src="assets/icons/render.svg" height="36" alt="render logo" title="render" />
+<img width="8" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/steam-dark.svg" /><img src="assets/icons/steam.svg" height="36" alt="steam web api logo" title="steam web api" /></picture>
 <img width="8" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="36" alt="tailwind css logo" title="tailwind css" />
 <img width="8" />
