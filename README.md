@@ -93,7 +93,7 @@
 <img width="8" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36" alt="python logo" title="python" />
 <img width="8" />
-<img src="assets/icons/render.svg" height="36" alt="render logo" title="render" />
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/render-light.svg" /><img src="assets/icons/render.svg" height="36" alt="render logo" title="render" /></picture>
 <img width="8" />
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/steam-dark.svg" /><img src="assets/icons/steam.svg" height="36" alt="steam web api logo" title="steam web api" /></picture>
 <img width="8" />
@@ -107,7 +107,7 @@
 <img width="8" />
 <img src="assets/icons/usbwebserver.png" height="36" alt="usbwebserver logo" title="usbwebserver" />
 <img width="8" />
-<img src="assets/icons/vercel.svg" height="36" alt="vercel logo" title="vercel" />
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/vercel-light.svg" /><img src="assets/icons/vercel.svg" height="36" alt="vercel logo" title="vercel" /></picture>
 <img width="8" />
 <img src="assets/icons/virtualbox.svg" height="36" alt="virtualbox logo" title="virtualbox" />
 <img width="8" />
