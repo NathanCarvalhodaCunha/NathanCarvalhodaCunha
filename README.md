@@ -18,7 +18,19 @@
 
 ###
 
-<p data-importer="text" align="left">I'm a Systems Development technician from Atibaia, Brazil, who enjoys building web applications and connecting software to hardware.<br><br>🌐 My portfolio is <a href="https://nathancarvalhodacunha.vercel.app">Nathan</a>: all my projects and certificates in one place<br>🎓 I completed High School + Technical Course in Systems Development (Dec 2026)<br>📚 In February 2027, I start my degree in Systems Analysis and Development at UNIFAAT, in Atibaia<br>💼 I work as a Young Apprentice (Administrative Assistant) at <a href="https://www.linkedin.com/company/papeis-havir/">Papeis Havir</a>, in the paper industry<br>🚀 My final project (TCC) is <a href="https://rehabit.com.br">Rehabit</a>: a physiotherapy tracking system integrated with an ESP32 digital goniometer<br>🌱 I'm currently studying Cloud (AWS), Cybersecurity and Networking (Cisco Networking Academy, TryHackMe)<br>📜 Certifications: Cisco Introduction to Cybersecurity, SQL Databases, Power BI, JavaScript and Python<br>🗣️ Languages: Portuguese (native), English (basic) and Spanish (basic)<br>🎯 I'm open to internships and junior roles in Cloud and Cybersecurity</p>
+<p data-importer="text" align="left">I'm a Systems Development technician from Atibaia, Brazil, who enjoys building web applications and connecting software to hardware.<br><br>🌐 My portfolio is <a href="https://nathancarvalhodacunha.vercel.app">Nathan</a>: all my projects and certificates in one place<br>🎓 I completed High School + Technical Course in Systems Development (Dec 2026)<br>📚 In February 2027, I start my degree in Systems Analysis and Development at UNIFAAT, in Atibaia<br>💼 I work as a Young Apprentice (Administrative Assistant) at <a href="https://www.linkedin.com/company/papeis-havir/">Papeis Havir</a>, in the paper industry<br>🐟 My open-source project is <a href="https://garoupa.vercel.app">Garoupa</a>: a personal finance system that anyone can use for free<br>🚀 My final project (TCC) is <a href="https://rehabit.com.br">Rehabit</a>: a physiotherapy tracking system integrated with an ESP32 digital goniometer<br>🌱 I'm currently studying Cloud (AWS), Cybersecurity and Networking (Cisco Networking Academy, TryHackMe)<br>📜 Certifications: Cisco Introduction to Cybersecurity, SQL Databases, Power BI, JavaScript and Python<br>🗣️ Languages: Portuguese (native), English (basic) and Spanish (basic)<br>🎯 I'm open to internships and junior roles in Cloud and Cybersecurity</p>
+
+###
+
+<h3 data-importer="text" align="left">⭐ Featured project</h3>
+
+###
+
+<div align="left">
+<a href="https://garoupa.vercel.app" target="_blank" title="Garoupa"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/projects/garoupa-dark-small.png" /><source media="(max-width: 600px)" srcset="assets/projects/garoupa-light-small.png" /><source media="(prefers-color-scheme: dark)" srcset="assets/projects/garoupa-dark.png" /><img src="assets/projects/garoupa-light.png" width="846" alt="Garoupa, an open-source personal finance system: the dashboard on a computer and on a phone" /></picture></a>
+</div>
+
+<p data-importer="text" align="left">Accounts, cards, recurring bills, budget, goals and investments in one place, built with Next.js, TypeScript and PostgreSQL.<br><a href="https://garoupa.vercel.app">Try it online</a> or <a href="https://github.com/NathanCarvalhodaCunha/garoupa">read the source code</a>.</p>
 
 ###
 
@@ -35,6 +47,8 @@
 <img width="8" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain.svg" height="36" alt="aws logo" title="aws" />
 <img width="8" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/better-auth-dark.svg" /><img src="assets/icons/better-auth.svg" height="36" alt="better auth logo" title="better auth" /></picture>
+<img width="8" />
 <img src="assets/icons/biscuit-manager.png" height="36" alt="biscuit manager logo" title="biscuit manager" />
 <img width="8" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="36" alt="bootstrap logo" title="bootstrap" />
@@ -48,6 +62,10 @@
 <img src="assets/icons/command-prompt.svg" height="36" alt="command prompt logo" title="command prompt" />
 <img width="8" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="36" alt="css logo" title="css" />
+<img width="8" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="36" alt="docker logo" title="docker" />
+<img width="8" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/drizzle-dark.svg" /><img src="assets/icons/drizzle.svg" height="36" alt="drizzle logo" title="drizzle" /></picture>
 <img width="8" />
 <img src="assets/icons/esbuild.svg" height="36" alt="esbuild logo" title="esbuild" />
 <img width="8" />
@@ -74,6 +92,8 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="36" alt="mysql logo" title="mysql" />
 <img width="8" />
 <img src="assets/icons/neon.svg" height="36" alt="neon logo" title="neon" />
+<img width="8" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/nextjs-dark.svg" /><img src="assets/icons/nextjs.svg" height="36" alt="next.js logo" title="next.js" /></picture>
 <img width="8" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="36" alt="node.js logo" title="node.js" />
 <img width="8" />
@@ -110,6 +130,8 @@
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/vercel-light.svg" /><img src="assets/icons/vercel.svg" height="36" alt="vercel logo" title="vercel" /></picture>
 <img width="8" />
 <img src="assets/icons/virtualbox.svg" height="36" alt="virtualbox logo" title="virtualbox" />
+<img width="8" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitest/vitest-original.svg" height="36" alt="vitest logo" title="vitest" />
 <img width="8" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="36" alt="vscode logo" title="vscode" />
 <img width="8" />
